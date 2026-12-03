@@ -1,0 +1,6 @@
+{
+  "name": "PequesMat - Matemáticas Divertidas para Niños",
+  "description": "Plataforma educativa infantil para niños de 4 a 8 años con sumas visuales, restas, multiplicaciones, repartos lógicos, ruleta y memorama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
